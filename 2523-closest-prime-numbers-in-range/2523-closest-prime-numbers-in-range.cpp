@@ -1,32 +1,29 @@
 class Solution {
 public:
-    bool isPrime(int num){
-        if(num<2){
-            return false;
-        }
-        for(int i=2; i*i<=num ;i++){
-            if(num% i ==0){
-                return false;
-            }
-        }
-        return true;
-    }
+ 
     vector<int> closestPrimes(int left, int right) {
-        int prev =-1;
-        int mini = INT_MAX;
-        vector<int>ans = {-1, -1};
-         for(int i= left; i<=right;i++){
-            if(isPrime(i)){
-                if(prev!=-1){
-                    int diff = i-prev;
-                    if(diff<mini){
-                        mini = diff;
-                        ans ={prev, i};
-                    }
-                }
-                prev = i;
+    vector<bool>prime(right+1, true);
+    prime[0] = false;
+    prime[1] = false;
+    for(int i=2; i*i<=right;i++){
+        if(prime[i]){
+            for(int j= i*i; j<=right; j+=i){
+                prime[j] = false;
             }
-         }
-     return ans;
+        }
+    }
+    int prev = -1;
+    int mini = INT_MAX;
+    vector<int>ans= {-1, -1};
+    for(int i = left; i<=right;i++){
+        if(prime[i]){
+            if(prev !=-1 && i-prev <mini){
+                mini = i-prev;
+                ans = {prev, i};
+            }
+            prev =i;
+        }
+    }
+    return ans;
     }
 };
