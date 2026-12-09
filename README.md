@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/kritiaggarwal4/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/kritiaggarwal4/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1927-sum-game](https://github.com/kritiaggarwal4/Leetcode/tree/master/1927-sum-game) |
+| [2523-closest-prime-numbers-in-range](https://github.com/kritiaggarwal4/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 | [2579-count-total-number-of-colored-cells](https://github.com/kritiaggarwal4/Leetcode/tree/master/2579-count-total-number-of-colored-cells) |
 | [3524-find-x-value-of-array-i](https://github.com/kritiaggarwal4/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/kritiaggarwal4/Leetcode/tree/master/3525-find-x-value-of-array-ii) |
@@ -483,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kritiaggarwal4/Leetcode/tree/master/1201-ugly-number-iii) |
+| [2523-closest-prime-numbers-in-range](https://github.com/kritiaggarwal4/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -499,4 +501,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kritiaggarwal4/Leetcode/tree/master/1201-ugly-number-iii) |
+## Primality Test
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/kritiaggarwal4/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
+## Sieve Theory
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/kritiaggarwal4/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/kritiaggarwal4/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 <!---LeetCode Topics End-->
