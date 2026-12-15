@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kritiaggarwal4/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1834-single-threaded-cpu](https://github.com/kritiaggarwal4/Leetcode/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/kritiaggarwal4/Leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [1992-find-all-groups-of-farmland](https://github.com/kritiaggarwal4/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/kritiaggarwal4/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kritiaggarwal4/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/kritiaggarwal4/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/kritiaggarwal4/Leetcode/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/kritiaggarwal4/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/kritiaggarwal4/Leetcode/tree/master/1020-number-of-enclaves) |
+| [1992-find-all-groups-of-farmland](https://github.com/kritiaggarwal4/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/kritiaggarwal4/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/kritiaggarwal4/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/kritiaggarwal4/Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/kritiaggarwal4/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/kritiaggarwal4/Leetcode/tree/master/1020-number-of-enclaves) |
+| [1992-find-all-groups-of-farmland](https://github.com/kritiaggarwal4/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/kritiaggarwal4/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Game Theory
 |  |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/kritiaggarwal4/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0733-flood-fill](https://github.com/kritiaggarwal4/Leetcode/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/kritiaggarwal4/Leetcode/tree/master/1020-number-of-enclaves) |
+| [1992-find-all-groups-of-farmland](https://github.com/kritiaggarwal4/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kritiaggarwal4/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Longest Common Subsequence
 |  |
